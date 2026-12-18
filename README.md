@@ -2,7 +2,7 @@
 
 **Full-Stack, AI & Creative Developer** — building across low-level **C++20 systems**, **on-device Android AI**, **offline-first tools**, **interactive 3D web experiences**, and **Blender 3D / brand design**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-anshgrinds.github.io-10b981?style=for-the-badge&logo=vercel&logoColor=white)](https://anshgrinds.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-anshgrinds.github.io-10b981?style=for-the-badge&logo=githubpages&logoColor=white)](https://anshgrinds.github.io/Portfolio/)
 [![Fiverr](https://img.shields.io/badge/Freelance-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/s/qD77kgV)
 [![Email](https://img.shields.io/badge/Email-anshgrind%40gmail.com-2563eb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshgrind@gmail.com)
 
@@ -27,8 +27,8 @@
 
 - **Systems & Performance:** Modern C++20, CMake, SIMD vector math, embedded storage formats, robotics telemetry
 - **AI & Native Android:** Kotlin, Jetpack Compose (Material 3), ONNX Runtime, MediaPipe GenAI, ML Kit, Gemini API, Android IPC/Accessibility
-- **Web & Offline-First Tools:** JavaScript, TypeScript, HTML/CSS, Three.js (WebGL), GSAP, Python (zero-dependency networking & SQLite)
-- **3D & Creative Craft:** Blender 5.2 (Cycles/EEVEE, environments, shading), Unreal Engine 5, Adobe Photoshop, Brand & UI Design
+- **Web & Offline-First Tools:** JavaScript (ES6+), HTML5/CSS3, Three.js (WebGL), GSAP, Python (zero-dependency networking & SQLite), GitHub Actions CI
+- **3D & Creative Craft:** Blender 5.2 (Cycles/EEVEE, environments, shading), Adobe Photoshop, Brand & UI Design
 
 ---
 
