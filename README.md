@@ -12,7 +12,8 @@
 
 | Project | What It Does | Core Tech | Link |
 | --- | --- | --- | --- |
-| **[VortexDB](https://github.com/Anshgrinds/vortexdb)** | Zero-dependency embedded time-series & high-dimensional vector search engine (SIMD, FP16, Product Quantization) | `C++20` `CMake` `SIMD` `CI` | [Repo](https://github.com/Anshgrinds/vortexdb) |
+| **[Singularity](https://github.com/Anshgrinds/singularity)** | Real-time General Relativistic black hole ray tracer & gravitational lensing observatory (RK4 geodesics, Kerr spin, Doppler beaming, EHT 1.3mm radio mode, binary mergers & LIGO GW strain) | `WebGL2` `GLSL` `GR Physics` `0 Deps` | [Live Demo](https://anshgrinds.github.io/singularity/) · [Repo](https://github.com/Anshgrinds/singularity) |
+| **[VortexDB](https://github.com/Anshgrinds/vortexdb)** | Zero-dependency embedded time-series & high-dimensional vector search engine (LSM-Tree, Gorilla, SIMD, HNSW, ACID MVCC, Async Server, CLI & Chaos DR) | `C++20` `CMake` `SIMD` `CI` | [Repo](https://github.com/Anshgrinds/vortexdb) |
 | **[Jarvis (`AgyDroid`)](https://github.com/Anshgrinds/jarvis)** | Native Android voice & autonomous agent assistant with 3-stage ONNX wake-word detection, Markdown skills & Accessibility automation | `Kotlin` `Compose` `ONNX` `MediaPipe` | [Repo](https://github.com/Anshgrinds/jarvis) |
 | **[BeamDrop](https://github.com/Anshgrinds/beamdrop)** | Zero-config, zero-dependency local Wi-Fi file transfer & bidirectional clipboard sync between PC and mobile | `Python` `WebView2` `PWA` `CI` | [Repo](https://github.com/Anshgrinds/beamdrop) |
 | **[HavenMesh](https://github.com/Anshgrinds/havenmesh)** | Offline emergency communications, triage dispatch & survivor registry hub built for zero-internet conditions | `Python` `SQLite` `Lamport Sync` | [Repo](https://github.com/Anshgrinds/havenmesh) |
